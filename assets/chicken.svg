@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Country chicken">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF3E4"/><stop offset="1" stop-color="#FFE3CB"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#D9541F"/><stop offset="0.55" stop-color="#B23B14"/><stop offset="1" stop-color="#8A2A0D"/>
+    </linearGradient>
+    <linearGradient id="tail" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E01B22"/><stop offset="1" stop-color="#F9A11B"/>
+    </linearGradient>
+    <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5A24A"/><stop offset="1" stop-color="#D9541F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="420" fill="url(#bg)"/>
+  <circle cx="300" cy="215" r="170" fill="#fff" opacity=".45"/>
+
+  <!-- ground -->
+  <ellipse cx="300" cy="368" rx="175" ry="20" fill="#2B1A14" opacity=".1"/>
+  <g stroke="#3E8E41" stroke-width="7" stroke-linecap="round" opacity=".55">
+    <path d="M120 366 q8 -22 16 -34"/><path d="M146 368 q-6 -20 -12 -32"/>
+    <path d="M462 366 q-8 -22 -16 -34"/><path d="M436 368 q6 -20 12 -32"/>
+  </g>
+
+  <!-- tail feathers -->
+  <g fill="url(#tail)">
+    <path d="M186 262 C126 244 96 178 118 122 c34 30 54 74 68 118 z"/>
+    <path d="M196 268 C142 232 132 158 166 108 c26 40 34 92 30 142 z"/>
+    <path d="M212 274 C182 226 194 156 238 118 c10 48 -4 104 -26 148 z"/>
+  </g>
+
+  <!-- body -->
+  <path d="M212 268 C196 190 250 132 322 132 c62 0 108 40 118 96 c10 58 -30 120 -108 126 c-64 5 -112 -30 -120 -86 z" fill="url(#body)"/>
+
+  <!-- wing -->
+  <path d="M268 222 C284 186 330 172 366 190 c26 14 34 46 20 74 c-16 30 -56 40 -88 26 c-24 -10 -36 -40 -30 -68 z" fill="url(#wing)"/>
+  <g stroke="#8A2A0D" stroke-width="4" stroke-linecap="round" opacity=".55" fill="none">
+    <path d="M288 244 q34 -14 68 -6"/><path d="M292 262 q34 -12 66 -4"/>
+  </g>
+
+  <!-- neck -->
+  <path d="M330 140 C348 106 384 92 414 104 c22 10 30 34 22 56 c-10 26 -40 40 -66 34 c-24 -6 -42 -30 -40 -54 z" fill="url(#body)"/>
+
+  <!-- head -->
+  <circle cx="418" cy="128" r="44" fill="#C8451A"/>
+
+  <!-- comb -->
+  <g fill="#D6271C">
+    <circle cx="398" cy="86" r="17"/><circle cx="422" cy="76" r="20"/><circle cx="446" cy="88" r="16"/>
+  </g>
+  <!-- wattle -->
+  <g fill="#D6271C">
+    <circle cx="428" cy="172" r="15"/><circle cx="414" cy="182" r="10"/>
+  </g>
+  <!-- beak -->
+  <path d="M458 122 L512 138 L458 152 z" fill="#F5A11B"/>
+  <!-- eye -->
+  <circle cx="436" cy="118" r="9" fill="#2B1A14"/>
+  <circle cx="439" cy="114" r="3.2" fill="#fff"/>
+
+  <!-- legs -->
+  <g stroke="#F5A11B" stroke-width="11" stroke-linecap="round" fill="none">
+    <path d="M290 348 v-24"/><path d="M348 348 v-24"/>
+    <path d="M290 350 l-22 12 M290 350 l22 12 M290 350 l0 16"/>
+    <path d="M348 350 l-22 12 M348 350 l22 12 M348 350 l0 16"/>
+  </g>
+</svg>
