@@ -3,12 +3,11 @@
 Website for KSK Farms — original country chicken and farm fresh eggs,
 Saravanampatti, Coimbatore.
 
-**Live:** https://ashwanth-kannan.github.io/ksk-farms/
 
 ## What it does
 - Bilingual (English / Tamil) with a language toggle
 - WhatsApp order builder — customers pick quantities and the message is
-  written for them, then sent to +91 98422 22323
+  written for them, then sent to the phone number
 - Orders are also emailed as a record (Web3Forms)
 - Tap-to-call and WhatsApp buttons throughout, sticky on mobile
 - Google Maps embed and directions
